@@ -1,0 +1,38 @@
+--- Environment ---
+Ignore the .env file containing secret keys and API credentials.
+.env
+
+--- Database ---
+Ignore the SQLite database and its temporary journal files.
+*.db
+*.db-shm
+*.db-wal
+
+--- Python ---
+Ignore Python virtual environment folders.
+venv/
+.venv/
+env/
+
+Ignore Python cache files and compiled files.
+pycache/
+*.pyc
+*.pyo
+*.pyd
+
+--- IDEs ---
+Ignore IDE-specific metadata folders.
+.idea/
+.vscode/
+*.swp
+
+--- Instance Folder ---
+Flask's instance folder can contain configuration and other sensitive files.
+/instance
+
+--- OS-specific ---
+Ignore macOS-specific files
+.DS_Store
+
+Ignore Windows thumbnail cache
+Thumbs.db
